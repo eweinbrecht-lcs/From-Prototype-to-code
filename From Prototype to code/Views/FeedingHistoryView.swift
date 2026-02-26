@@ -16,31 +16,44 @@ struct FeedingHistoryView: View {
         NavigationStack{
             VStack {
                 Picker("Current Selection", selection: $selection) {
-                  Text("Meals").tag("Meals")
+                    Text("Meals").tag("Meals")
                     Text("Planned Food").tag("Planned Food")
                     Text("History").tag("History")
                 }
                 .pickerStyle(.segmented)
-                Spacer()
                 
-            }
-            .padding()
-            .navigationTitle("Piper")
-            .toolbar{
-                ToolbarItem(placement: .topBarLeading)
-                {
-                    Button{
-                    }label: {
-                        Text("\(Image(systemName:"chevron.backward"))Pets")
-                        
+                List{
+                    FeedView(time: "7AM", frequency: "Daily", foodName: "Kibble", scoops: 2)
+                    FeedView(time: "7AM", frequency: "Daily", foodName: "Kibble", scoops: 2)
+                    FeedView(time: "7AM", frequency: "Daily", foodName: "Kibble", scoops: 2)
+                    FeedView(time: "7AM", frequency: "Daily", foodName: "Kibble", scoops: 2)
+                    FeedView(time: "7AM", frequency: "Daily", foodName: "Kibble", scoops: 2)
+                }
+
+                    
+                    Spacer()
+                    
+                }
+                .padding()
+                .navigationTitle("Piper")
+                .toolbar{
+                    ToolbarItem(placement: .topBarLeading)
+                    {
+                        Button{
+                        }label: {
+                            Text("\(Image(systemName:"chevron.backward"))Pets")
+                            
+                        }
                     }
                 }
             }
         }
     }
-}
+
+    
+    
+    #Preview {
+        FeedingHistoryView()
+    }
 
 
-#Preview {
-    FeedingHistoryView()
-}
