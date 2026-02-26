@@ -11,7 +11,7 @@ import SwiftUI
 struct From_Prototype_to_codeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            FeedingHistoryView()
         }
     }
 }

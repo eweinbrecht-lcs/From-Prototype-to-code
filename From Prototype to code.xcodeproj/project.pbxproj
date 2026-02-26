@@ -6,17 +6,18 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		CA7369052F50885600694FEC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA7369012F50885600694FEC /* Assets.xcassets */; };
+		CA7369062F50885600694FEC /* FeedingHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7369022F50885600694FEC /* FeedingHistoryView.swift */; };
+		CA7369072F50885600694FEC /* From_Prototype_to_codeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7369032F50885600694FEC /* From_Prototype_to_codeApp.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		CA7368E52F50879A00694FEC /* From Prototype to code.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "From Prototype to code.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA7369012F50885600694FEC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CA7369022F50885600694FEC /* FeedingHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedingHistoryView.swift; sourceTree = "<group>"; };
+		CA7369032F50885600694FEC /* From_Prototype_to_codeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = From_Prototype_to_codeApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		CA7368E72F50879A00694FEC /* From Prototype to code */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "From Prototype to code";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		CA7368E22F50879A00694FEC /* Frameworks */ = {
@@ -32,7 +33,7 @@
 		CA7368DC2F50879A00694FEC = {
 			isa = PBXGroup;
 			children = (
-				CA7368E72F50879A00694FEC /* From Prototype to code */,
+				CA7369042F50885600694FEC /* From Prototype to code */,
 				CA7368E62F50879A00694FEC /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +44,24 @@
 				CA7368E52F50879A00694FEC /* From Prototype to code.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		CA7369042F50885600694FEC /* From Prototype to code */ = {
+			isa = PBXGroup;
+			children = (
+				CA7369012F50885600694FEC /* Assets.xcassets */,
+				CA7369032F50885600694FEC /* From_Prototype_to_codeApp.swift */,
+				CA7369082F50888000694FEC /* Views */,
+			);
+			path = "From Prototype to code";
+			sourceTree = "<group>";
+		};
+		CA7369082F50888000694FEC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CA7369022F50885600694FEC /* FeedingHistoryView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +78,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				CA7368E72F50879A00694FEC /* From Prototype to code */,
 			);
 			name = "From Prototype to code";
 			packageProductDependencies = (
@@ -109,6 +125,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA7369052F50885600694FEC /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +136,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA7369062F50885600694FEC /* FeedingHistoryView.swift in Sources */,
+				CA7369072F50885600694FEC /* From_Prototype_to_codeApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
